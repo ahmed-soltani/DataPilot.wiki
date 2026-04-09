@@ -23,6 +23,7 @@ Dabei steht Meike vor folgenden Herausforderungen:
 Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgabe.
 
 **Teilnehmende:**
+
 | Name | Matrikelnummer | Mail-Adresse | username |
 |Yusuf Can | 104851 | yuca8162@bht-berlin.de |yusufcan104851_83461 |
 |Yusuf Acikalin | 922060 | s59408@bht-berlin.de |acclight_11135    |

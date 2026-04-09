@@ -1,6 +1,3 @@
----
-title: Startseite
----
 **Teamname:**
 DataPilot
 **Projektname:**
@@ -34,6 +31,12 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 |Ahmed Soltani | 100972 | ahso4137@bht-berlin.de | Ahmed Soltani (100972) / Chtotoy |
 |Berke Girgin  | 920258  | s55331@bht-berlin.de   | berke223439 |
 |Youssef Elfekih| 100961 | yoel9613@bht-berlin.de | f9eh |
+
+| header | header | header | header |
+| ------ | ------ | ------ | ------ |
+|        |        |        |        |
+|        |        |        |        |
+|        |        |        |        |
 
 **Art des Projekts:** Desktop-Anwendung
 

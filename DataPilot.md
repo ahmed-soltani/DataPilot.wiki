@@ -1,5 +1,7 @@
-**Teamname: **DataPilot
-**Projektname:** DataPilot
+**Teamname:**
+DataPilot
+**Projektname:**
+DataPilot
 
 **Prjektbeschreibung: **
 Das Ziel unseres Projekts ist die Entwicklung einer Desktop-Anwendung, die diesen gesamten Analyseprozess automatisiert und gleichzeitig verständlich darstellt. 

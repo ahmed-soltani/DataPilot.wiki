@@ -1,12 +1,12 @@
-Teamname: DataPilot
-Projektname: DataPilot
+**Teamname: **DataPilot
+**Projektname:** DataPilot
 
-Prjektbeschreibung: 
+**Prjektbeschreibung: **
 Das Ziel unseres Projekts ist die Entwicklung einer Desktop-Anwendung, die diesen gesamten Analyseprozess automatisiert und gleichzeitig verständlich darstellt. 
 DataPilot ermöglicht es, aus einfachen CSV-Datensätzen strukturiert und nachvollziehbare Erkenntnisse zu gewinnen. Dabei setzen wir auf Benutzerfreundlichkeit und Intuitivität.
 Wir möchten, dass unsere Anwendung so benutzerfreundlich ist, dass insbesondere Nicht-ITler keine Probleme bei der Nutzung der Anwendung haben. Doch wie stellen wir uns den Ablauf der Nutzung vor? 
 
-Anwendungsfall:
+**Anwendungsfall:**
 Meike ist Projektmanagerin in einem mittelständischen Unternehmen und ist regelmäßig mit der Analyse von Geschäftsdaten konfrontiert. 
 
 Für ein aktuelles Projekt erhält sie mehrere CSV-Dateien mit dem Ziel der Analyse, Interpretation, Erkennung von Trends und Zusammenhängen, um fundierte Entscheidungen abzuleiten.
@@ -20,7 +20,7 @@ Dabei steht Meike vor folgenden Herausforderungen:
 
 Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgabe.
 
-Teilnehmende:
+**Teilnehmende:**
 | Name | Matrikelnummer | Mail-Adresse | username |
 |Yusuf Can | 104851 | yuca8162@bht-berlin.de |yusufcan104851_83461 |
 |Yusuf Acikalin | 922060 | s59408@bht-berlin.de |acclight_11135        |
@@ -29,8 +29,8 @@ Teilnehmende:
 |Berke Girgin  | 920258  | s55331@bht-berlin.de   | berke223439 |
 |Youssef Elfekih| 100961 | yoel9613@bht-berlin.de | f9eh |
 
-Art des Projekts: Desktop-Anwendung
+**Art des Projekts:** Desktop-Anwendung
 
-Festen Team-Meetings Tage: Dienstags Präsenz in der Uni
+**Festen Team-Meetings Tage:** Dienstags Präsenz in der Uni
 
-Kommunikationskanäle: Discord und WhatsApp
+**Kommunikationskanäle:** Discord und WhatsApp

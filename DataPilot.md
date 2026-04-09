@@ -25,7 +25,7 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 **Teilnehmende:**
 | Name | Matrikelnummer | Mail-Adresse | username |
 |Yusuf Can | 104851 | yuca8162@bht-berlin.de |yusufcan104851_83461 |
-|Yusuf Acikalin | 922060 | s59408@bht-berlin.de |acclight_11135        |
+|Yusuf Acikalin | 922060 | s59408@bht-berlin.de |acclight_11135    |
 |Leon Boyi | 921827 | s50794@bht-berlin.de  | Reatsu |
 |Ahmed Soltani | 100972 | ahso4137@bht-berlin.de | Ahmed Soltani (100972) / Chtotoy |
 |Berke Girgin  | 920258  | s55331@bht-berlin.de   | berke223439 |

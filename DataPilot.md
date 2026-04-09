@@ -37,7 +37,7 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 **Kommunikationskanäle:** Discord und WhatsApp
 | header | header | header | header |
 | ------ | ------ | ------ | ------ |
-| Yusuf Can       | 104851        |        |        |
+| Yusuf Can       | 104851        | yuca8162@bht-berlin.de       | yusufcan104851_83461        |
 |        |        |        |        |
 |        |        |        |        |
 |        |        |        |        |

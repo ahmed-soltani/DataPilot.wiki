@@ -30,9 +30,16 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 | Leon Boyi | 921827 | s50794@bht-berlin.de | Reatsu |
 |Youssef Elfekih| 100961 | yoel9613@bht-berlin.de | f9eh |
 |Ahmed Soltani | 100972 | ahso4137@bht-berlin.de | Ahmed Soltani (100972) / Chtotoy |
-
 **Art des Projekts:** Desktop-Anwendung
 
 **Festen Team-Meetings Tage:** Dienstags Präsenz in der Uni
 
 **Kommunikationskanäle:** Discord und WhatsApp
+| header | header | header | header |
+| ------ | ------ | ------ | ------ |
+|        |        |        |        |
+|        |        |        |        |
+|        |        |        |        |
+|        |        |        |        |
+|        |        |        |        |
+|        |        |        |        |

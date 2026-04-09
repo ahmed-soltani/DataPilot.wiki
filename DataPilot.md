@@ -33,7 +33,7 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 |Youssef Elfekih| 100961 | yoel9613@bht-berlin.de | f9eh |
 
 | Name | Matrikelnummer | Mail-Adresse | Discord-Username |
-| ------ | ------ | ------ | ------ |
+| Yusuf Can | 104851 | yuca8162@bht-berlin.de | yusufcan104851_83461 |
 |        |        |        |        |
 |        |        |        |        |
 |        |        |        |        |

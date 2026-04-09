@@ -40,6 +40,7 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 | Yusuf Can       | 104851        | yuca8162@bht-berlin.de       | yusufcan104851_83461        |
 | Yusuf Acikalin        | 922060        | s59408@bht-berlin.de        | acclight_11135        |
 | Leon Boyi       | 921827        | s50794@bht-berlin.de        | Reatsu        |
+| 
 | Youssef El Fekih        | 100961        | yoel9613@bht-berlin.de        | f9ih        |
 |         |        |        |        |
 |         |        |        |        |

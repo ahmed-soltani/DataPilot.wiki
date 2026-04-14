@@ -3,7 +3,7 @@ DataPilot
 **Projektname:**
 DataPilot
 
-**Prjektbeschreibung:**
+**Projektbeschreibung:**
 Das Ziel unseres Projekts ist die Entwicklung einer Desktop-Anwendung, die diesen gesamten Analyseprozess automatisiert und gleichzeitig verständlich darstellt. 
 DataPilot ermöglicht es, aus einfachen CSV-Datensätzen strukturiert und nachvollziehbare Erkenntnisse zu gewinnen. Dabei setzen wir auf Benutzerfreundlichkeit und Intuitivität.
 Wir möchten, dass unsere Anwendung so benutzerfreundlich ist, dass insbesondere Nicht-ITler keine Probleme bei der Nutzung der Anwendung haben. Doch wie stellen wir uns den Ablauf der Nutzung vor? 

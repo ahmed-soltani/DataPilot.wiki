@@ -37,3 +37,5 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 | Youssef El Fekih        | 100961        | yoel9613@bht-berlin.de        | f9ih        |
 | Ahmed Soltani         | 100972        | ahso4137@bht-berlin.de        | Chtotoy        |
 | Berke Girgin        | 920258        | s55331@bht-berlin.de        | berke223439        |
+
+[DataPilot Pitch](./DataPilot Pitch)

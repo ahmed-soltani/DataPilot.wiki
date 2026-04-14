@@ -38,4 +38,4 @@ Mit unserer Anwendung erhält Meike eine automatisierte Lösung für ihre Aufgab
 | Ahmed Soltani         | 100972        | ahso4137@bht-berlin.de        | Chtotoy        |
 | Berke Girgin        | 920258        | s55331@bht-berlin.de        | berke223439        |
 
-[DataPilot Pitch](./DataPilot Pitch)
+[DataPilot Pitch](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot/-/wikis/uploads/fe130aa1cf177880f8485e7f8215f821/Data_Pilot_Pitch.pdf)

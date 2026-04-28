@@ -8,7 +8,6 @@ Our application DataPilot is self-understanding, guiding the user from data impo
 ## 1. App Entry
 - User launches the desktop application
 - Landing screen provides:
-  - “ Sign in (if not already)
   - “Open Project”
   - “Recent Sessions”
 
@@ -18,14 +17,19 @@ Our application DataPilot is self-understanding, guiding the user from data impo
 - User opens recent sessions
 - Recent CSV analysis and charts get displayed
 
+---
+
 ## 3. Open Project
 - User has to create a project
+
+---
 
 ## 4. File Upload
 - User imports one or multiple CSV files
 - Supported interactions:
   - Drag & drop
   - Upload function
+  
 ---
 
 ## 5. Data Cleaning
@@ -37,6 +41,8 @@ Our application DataPilot is self-understanding, guiding the user from data impo
 
 System behavior:
 - Validates file format and encoding
+
+---
 
 ## 6. Exploration
 - User explores the dataset:

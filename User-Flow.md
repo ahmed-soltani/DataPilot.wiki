@@ -11,7 +11,7 @@ Our application DataPilot is self-understanding, guiding the user from data impo
   - “ Sign in (if not already)
   - “Open Project”
   - “Recent Sessions”
-  - 
+
 ---
 
 ## 2. Recent Sessions (If existing)

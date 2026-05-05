@@ -1,6 +1,6 @@
-### DataPilot Implementation Process ###
+# DataPilot Implementation Process #
 
 ---
-# Sprint 1 #
+### Sprint 1 ###
 
 ---

@@ -90,3 +90,19 @@ It forms the foundation of the application, since all further processing and ana
 ### Sprint 3 ###
 
 We have to prepare a final prototype for the upcoming playtest. Therefore, we created several tasks.
+
+**1. Design of the GUI and help functions**
+
+In this task we want to improve the GUI, especially the user experience should be improved. 
+- Unnecessary buttons e.g. renaming a button if there is no project already should be invisible for the user
+- The chart GUI and the project GUI are not connected together, this has to be fixed to only have one application
+- There should be some helping functions for the user in case the user does not know or understand how navigation is possible inside the application
+
+**2. Establishing a CSV connection to the chart feature**
+
+- The chart creation dialog currently uses a hardcoded placeholder DataFrame. Now that users can upload CSV files within a project, the chart feature should read the actual columns from that file.
+
+**3. Dashboard feature**
+We have to implement the first version of how our dashboard feature for DataPilot would look like.
+
+The dashboard provides a visual overview of processed data, including charts and plots. It serves as the main interface for users to quickly understand insights within a selected project.

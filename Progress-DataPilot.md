@@ -85,7 +85,5 @@ We have to implement the logic of our file management system.
 This component is responsible for handling all interactions with user-provided data.  
 It forms the foundation of the application, since all further processing and analysis depend on correctly loaded and validated input data.
 
-
-
-
 ---
+

@@ -87,3 +87,6 @@ It forms the foundation of the application, since all further processing and ana
 
 ---
 
+### Sprint 3 ###
+
+We have to prepare a final prototype for the upcoming playtest. Therefore, we created several tasks.

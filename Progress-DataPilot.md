@@ -103,6 +103,7 @@ In this task we want to improve the GUI, especially the user experience should b
 - The chart creation dialog currently uses a hardcoded placeholder DataFrame. Now that users can upload CSV files within a project, the chart feature should read the actual columns from that file.
 
 **3. Dashboard feature**
-We have to implement the first version of how our dashboard feature for DataPilot would look like.
+
+- We have to implement the first version of how our dashboard feature for DataPilot would look like.
 
 The dashboard provides a visual overview of processed data, including charts and plots. It serves as the main interface for users to quickly understand insights within a selected project.

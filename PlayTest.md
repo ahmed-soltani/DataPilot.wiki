@@ -74,7 +74,23 @@ Summarize the questionnaire ratings here.
 | Performance | 91% |
 | Would Use Again | 64% |
 
-!!!!!!!!!!!!!!!!!!!Include charts and visualizations where appropriate.!!!!!!!!!!
+### Overall Satisfaction
+
+![Overall Satisfaction](uploads/fe130aa1cf177880f8485e7f8215f821/Overall Satisfaction chart.png)
+
+The majority of participants reported being satisfied with the application.
+
+### Time to Learn Chart Creation
+
+![Time to Learn Chart Creation](uploads/fe130aa1cf177880f8485e7f8215f821/Time to Learn Chart Creation.png)
+
+Most participants were able to create charts after reading the provided instructions.
+
+### Would You Use DataPilot?
+
+![Would You Use DataPilot](uploads/fe130aa1cf177880f8485e7f8215f821/Would you use DataPilot for data analysis.png)
+
+Most participants indicated that they would consider using DataPilot for future data analysis tasks.
 
 ### 3.2 Qualitative Results
 
@@ -147,9 +163,9 @@ The collected feedback helped identify strengths of the application as well as a
 
 ## Appendix (Optional)
 
-### A. [Questionnaire] (https://docs.google.com/forms/d/e/1FAIpQLSc4GI8xFZ2rl9iM-SHUii6E7EUNsT3byBsuMJButKdl2aTigw/viewform)
+### A. [Questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSc4GI8xFZ2rl9iM-SHUii6E7EUNsT3byBsuMJButKdl2aTigw/viewform)
 
-### B. [Test scenarios] (link)
- [Test questions] (link)
+### B. [Test scenarios](uploads/fe130aa1cf177880f8485e7f8215f821/Testplan.pdf)
+ [Test questions](uploads/fe130aa1cf177880f8485e7f8215f821/Testfrage.pdf)
 
 Insert detailed survey results, charts, or exported data here.

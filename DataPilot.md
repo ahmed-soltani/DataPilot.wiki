@@ -15,7 +15,7 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
 2. [Requirements and Use Cases](Requirements-and-Use-Cases)
 3. [Architecture and Data Model](Architecture-and-Data-Model)
     - System Architecture
-    - Data Model (UML: class, use case, activity)
+    - Data Model 
     - Design Decisions
     - Tech Stack
 4. [Developer Guide](Developer-Guide)
@@ -25,15 +25,19 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
     - Running Tests
     - Deployment / Build Executable
     - Known Issues & Technical Debt
-5. [Process](Process)
-    - Sprint 1
-    - Sprint 2
-    - Sprint 3
-6. [Lessons Learned](Lessons-Learned)
-7. [Playtest Evaluation](PlayTest)
-8. [User Guide](User-Guide)
+5. [User Guide](User-Guide)
     - System Requirements
     - Installation
     - First Steps
     - Features & Workflows (annotated screenshots)
     - FAQ 
+6. [Process](Process)
+    - Meeting protocol
+    - Sprint 1
+    - Sprint 2
+    - Sprint 3
+    - Sprint 4
+    - Sprint 5
+    - Sprint 6
+7. [Playtest Evaluation](PlayTest)
+8. [Lessons Learned](Lessons-Learned) 

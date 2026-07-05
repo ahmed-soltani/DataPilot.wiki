@@ -167,5 +167,3 @@ The collected feedback helped identify strengths of the application as well as a
 
 ### B. [Test scenarios](uploads/fe130aa1cf177880f8485e7f8215f821/Testplan.pdf)
  [Test questions](uploads/fe130aa1cf177880f8485e7f8215f821/Testfrage.pdf)
-
-Insert detailed survey results, charts, or exported data here.

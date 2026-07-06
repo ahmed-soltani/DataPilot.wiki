@@ -73,18 +73,18 @@ NFR#009: The user interface must remain consistent across views.<br>
 
 
 ## Use cases
-### Use case #01: Project view
-[Use case #01: Project view](uploads/diagrams/UC-project.png)
+### Use case #01: Home view
+![Home view](uploads/diagrams/UC-home.png)
 
 
-### Use case #02:
-[]()
+### Use case #02: Project View
+![Project View](uploads/diagrams/UC-project.png)
 
-### Use case #03:
-[]()
+### Use case #03: Chart View
+![Chart View](uploads/diagrams/UC-chart.png)
 
-### Use case #04:
-[]()
+### Use case #04: Dashboard View
+![Dashboard View](uploads/diagrams/UC-dashboard.png)
 
-### Use case #05:
-[]()
+### Use case #05: AI View
+![AI View](uploads/diagrams/UC-AI.png)

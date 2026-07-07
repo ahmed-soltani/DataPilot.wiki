@@ -4,7 +4,7 @@
 - [Requirements and Use Cases](Requirements-and-Use-Cases)
 - [Architecture and Data Model](Architecture-and-Data-Model)
 - [Developer Guide](Developer-Guide)
+- [User Guide](User-Guide)
 - [Process](Process)
 - [Lessons Learned](Lessons-Learned)
 - [Playtest Evaluation](PlayTest)
-- [User Guide](User-Guide)

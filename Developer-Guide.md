@@ -139,7 +139,7 @@ pytest
 
 ### Test coverage
 Automated tests currently focus on the persistence layer and the AI service layer.<br>
-There is no automated frontend/GUI test suite. UI functionality was validated manually and through the playtest (see [Playtest Evaluation](PlayTest)).
+There is no automated frontend/GUI test suite. UI functionality was validated manually and through the playtest (see [Playtest Evaluation](Playtest-Evaluation)).
 
 | Test file | Purpose |
 | ---- | ----- |

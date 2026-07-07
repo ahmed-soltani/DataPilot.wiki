@@ -37,13 +37,10 @@ DataPilot<br>
 |--src<br>
 |  |--ai<br>
 |  |  |--providers<br>
-|  |  |  |--__init__.py<br>
 |  |  |  |--openrouter_client.py<br>
 |  |  |--ui<br>
-|  |  |  |--__init__.py<br>
 |  |  |  |--ai_assistant_launcher.py<br>
 |  |  |  |--ai_suggestions_dialog.py<br>
-|  |  |--__init__.py<br>
 |  |  |--ai_service.py<br>
 |  |  |--dataset_profiler.py<br>
 |  |  |--llm_analysis_service.py<br>
@@ -52,13 +49,11 @@ DataPilot<br>
 |  |  |--recommendation_service.py<br>
 |  |--charts<br>
 |  |  |--ui<br>
-|  |  |  |--__init__.py<br>
 |  |  |  |--add_chart_dialog.py<br>
 |  |  |  |--base_chart_dialog.py<br>
 |  |  |  |--chart_view.py<br>
 |  |  |  |--interactive_chart_preview.py<br>
 |  |  |  |--modify_chart_dialog.py<br>
-|  |  |--__init__.py<br>
 |  |  |--chart_service.py<br>
 |  |  |--interactive_render.py<br>
 |  |  |--models.py<br>
@@ -78,7 +73,6 @@ DataPilot<br>
 |  |  |--csv_resource_service.py<br>
 |  |  |--csv_validator.py<br>
 |  |--project<br>
-|  |  |--__init__.py<br>
 |  |  |--analyse_window_gui.py<br>
 |  |  |--clean_window_gui.py<br>
 |  |  |--dialog_gui.py<br>
@@ -92,13 +86,11 @@ DataPilot<br>
 |  |  |  |--datapilotlogo.ico<br>
 |  |  |  |--folder-icon.png<br>
 |  |  |--ui<br>
-|  |  |  |--__init__.py<br>
 |  |  |  |--confirm_dialog.py<br>
 |  |  |  |--language_toggle_button.py<br>
 |  |  |  |--message_dialog.py<br>
 |  |  |  |--sort_button.py<br>
 |  |  |  |--theme_toggle_button.py<br>
-|  |  |--__init__.py<br>
 |  |  |--app_icon.py<br>
 |  |  |--config.py<br>
 |  |  |--helpOverlay.py<br>
@@ -107,7 +99,6 @@ DataPilot<br>
 |  |  |--style_light.qss<br>
 |  |  |--style_dark.qss<br>
 |  |  |--theme_manager.py<br>
-|  |--__init__.py<br>
 |--tests<br>
 |  |--ai<br>
 |  |  |--test_ai_service.py<br>

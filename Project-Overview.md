@@ -29,9 +29,9 @@ Responsibilities were not strictly separated. Major architectural and organizati
 
 | Name | Matrikelnummer | Responsibility |
 | ---- | -------------- | -------------- | 
-| Ahmed Soltani<br>Youssef El Fekih | 100972<br>100961 | - Chart feature<br>- Data validation<br>- Dashboard feature<br>- ML feature<br>- AI Chatbot integration<br>- Tech stack research<br>- Corporate design<br>- Bug fixing |
-| Leon Boyi<br>Yusuf Acikalin | 921827<br>922060 | - File management feature<br>- Dashboard |
-| Berke Girgin<br>Yusuf Can | 920258<br>104851 | - Overall project architecture and boilerplate setup<br>- Style definition and UI design<br>- Internationalization and language switching<br>- Theme management (light/dark mode)<br>- CI/CD pipeline<br>- Project management feature<br>- Data and CSV cleaning feature<br>- Bug fixes |
+| Ahmed Soltani<br>Youssef El Fekih | 100972<br>100961 | - Chart feature<br>- Data validation<br>- Dashboard feature<br>- ML feature<br>- AI Chatbot integration<br>- Tech stack research<br>- Corporate design<br>- Bug fixing<br>- Documentation |
+| Berke Girgin<br>Yusuf Can | 920258<br>104851 | - File management feature<br>- Dashboard<br>- Presentation |
+| Leon Boyi<br>Yusuf Acikalin | 921827<br>922060 | - Overall project architecture and boilerplate setup<br>- Style definition and UI design<br>- Internationalization and language switching<br>- Theme management (light/dark mode)<br>- CI/CD pipeline<br>- Project management feature<br>- Data and CSV cleaning feature<br>- Bug fixes<br>- Presentation and live demo |
 
 ## Links & Access
 | Resource | Link | Notes |

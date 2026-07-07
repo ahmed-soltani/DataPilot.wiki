@@ -6,5 +6,5 @@
 - [Developer Guide](Developer-Guide)
 - [User Guide](User-Guide)
 - [Process](Process)
+- [Playtest Evaluation](Playtest-Evaluation)
 - [Lessons Learned](Lessons-Learned)
-- [Playtest Evaluation](PlayTest)

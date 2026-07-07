@@ -26,98 +26,99 @@ The applicatino can be started directly after installing the dependencies.
 When run.py is executed, the application initializes the database, creates the QApplication, applies the application icon, opens the app main window.
 
 ## Project Structure
-DataPilot<br>
-|--alembic<br>
-|--data<br>
-|--outputs<br>
-|  |--projects<br>
-|  |  |--[specific_project]<br>
-|  |  |  |--csv<br>
-|  |  |  |--charts<br>
-|--src<br>
-|  |--ai<br>
-|  |  |--providers<br>
-|  |  |  |--openrouter_client.py<br>
-|  |  |--ui<br>
-|  |  |  |--ai_assistant_launcher.py<br>
-|  |  |  |--ai_suggestions_dialog.py<br>
-|  |  |--ai_service.py<br>
-|  |  |--dataset_profiler.py<br>
-|  |  |--llm_analysis_service.py<br>
-|  |  |--llm_config.py<br>
-|  |  |--models.py<br>
-|  |  |--recommendation_service.py<br>
-|  |--charts<br>
-|  |  |--ui<br>
-|  |  |  |--add_chart_dialog.py<br>
-|  |  |  |--base_chart_dialog.py<br>
-|  |  |  |--chart_view.py<br>
-|  |  |  |--interactive_chart_preview.py<br>
-|  |  |  |--modify_chart_dialog.py<br>
-|  |  |--chart_service.py<br>
-|  |  |--interactive_render.py<br>
-|  |  |--models.py<br>
-|  |  |--registry.py<br>     
-|  |  |--render.py<br>
-|  |  |--storage.py<br>
-|  |  |--validators.py<br>  
-|  |--dashboard<br>
-|  |  |--dashboard_view.py<br> 
-|  |  |--models.py<br>
-|  |  |--dashboard_service.py<br>
-|  |--data<br>
-|  |  |--database<br>
-|  |  |  |--database.py<br>
-|  |  |  |--models.py<br>
-|  |  |  |--ProjectService.py<br>
-|  |  |--csv_resource_service.py<br>
-|  |  |--csv_validator.py<br>
-|  |--project<br>
-|  |  |--analyse_window_gui.py<br>
-|  |  |--clean_window_gui.py<br>
-|  |  |--dialog_gui.py<br>
-|  |  |--project_window_gui.py<br>
-|  |  |--projectcontroller.py<br>
-|  |  |--start_window_gui.py<br>
-|  |--shared<br>
-|  |  |--assets<br>
-|  |  |  |--svg-icon.png<br>
-|  |  |  |--datapilotlogo.png<br>
-|  |  |  |--datapilotlogo.ico<br>
-|  |  |  |--folder-icon.png<br>
-|  |  |--ui<br>
-|  |  |  |--confirm_dialog.py<br>
-|  |  |  |--language_toggle_button.py<br>
-|  |  |  |--message_dialog.py<br>
-|  |  |  |--sort_button.py<br>
-|  |  |  |--theme_toggle_button.py<br>
-|  |  |--app_icon.py<br>
-|  |  |--config.py<br>
-|  |  |--helpOverlay.py<br>
-|  |  |--language_manager.py<br>
-|  |  |--paths.py<br>
-|  |  |--style_light.qss<br>
-|  |  |--style_dark.qss<br>
-|  |  |--theme_manager.py<br>
-|--tests<br>
-|  |--ai<br>
-|  |  |--test_ai_service.py<br>
-|  |  |--test_dataset_profiler.py<br>
-|  |  |--test_recommendation_service.py<br>
-|  |--database<br>
-|  |  |--test_crud.py<br>
-|  |--test.py<br>
-|--.env.example<br>
-|--.gitignore<br>
-|--.gitlab-ci.yml<br>
-|--alembic.ini<br>
-|--database.db<br>
-|--DataPilot.spec<br>
-|--pyproject.toml<br>
-|--README.md<br>
-|--requirements.txt<br>
-|--run.py<br>
-
+`
+DataPilot
+|--alembic
+|--data
+|--outputs
+|  |--projects
+|  |  |--[specific_project]
+|  |  |  |--csv
+|  |  |  |--charts
+|--src
+|  |--ai
+|  |  |--providers
+|  |  |  |--openrouter_client.py
+|  |  |--ui
+|  |  |  |--ai_assistant_launcher.py
+|  |  |  |--ai_suggestions_dialog.py
+|  |  |--ai_service.py
+|  |  |--dataset_profiler.py
+|  |  |--llm_analysis_service.py
+|  |  |--llm_config.py
+|  |  |--models.py
+|  |  |--recommendation_service.py
+|  |--charts
+|  |  |--ui
+|  |  |  |--add_chart_dialog.py
+|  |  |  |--base_chart_dialog.py
+|  |  |  |--chart_view.py
+|  |  |  |--interactive_chart_preview.py
+|  |  |  |--modify_chart_dialog.py
+|  |  |--chart_service.py
+|  |  |--interactive_render.py
+|  |  |--models.py
+|  |  |--registry.py     
+|  |  |--render.py
+|  |  |--storage.py
+|  |  |--validators.py  
+|  |--dashboard
+|  |  |--dashboard_view.py 
+|  |  |--models.py
+|  |  |--dashboard_service.py
+|  |--data
+|  |  |--database
+|  |  |  |--database.py
+|  |  |  |--models.py
+|  |  |  |--ProjectService.py
+|  |  |--csv_resource_service.py
+|  |  |--csv_validator.py
+|  |--project
+|  |  |--analyse_window_gui.py
+|  |  |--clean_window_gui.py
+|  |  |--dialog_gui.py
+|  |  |--project_window_gui.py
+|  |  |--projectcontroller.py
+|  |  |--start_window_gui.py
+|  |--shared
+|  |  |--assets
+|  |  |  |--svg-icon.png
+|  |  |  |--datapilotlogo.png
+|  |  |  |--datapilotlogo.ico
+|  |  |  |--folder-icon.png
+|  |  |--ui
+|  |  |  |--confirm_dialog.py
+|  |  |  |--language_toggle_button.py
+|  |  |  |--message_dialog.py
+|  |  |  |--sort_button.py
+|  |  |  |--theme_toggle_button.py
+|  |  |--app_icon.py
+|  |  |--config.py
+|  |  |--helpOverlay.py
+|  |  |--language_manager.py
+|  |  |--paths.py
+|  |  |--style_light.qss
+|  |  |--style_dark.qss
+|  |  |--theme_manager.py
+|--tests
+|  |--ai
+|  |  |--test_ai_service.py
+|  |  |--test_dataset_profiler.py
+|  |  |--test_recommendation_service.py
+|  |--database
+|  |  |--test_crud.py
+|  |--test.py
+|--.env.example
+|--.gitignore
+|--.gitlab-ci.yml
+|--alembic.ini
+|--database.db
+|--DataPilot.spec
+|--pyproject.toml
+|--README.md
+|--requirements.txt
+|--run.py
+`
 
 ## Running Tests
 

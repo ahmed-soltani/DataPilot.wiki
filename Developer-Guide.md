@@ -26,7 +26,6 @@ The applicatino can be started directly after installing the dependencies.
 When run.py is executed, the application initializes the database, creates the QApplication, applies the application icon, opens the app main window.
 
 ## Project Structure
-`
 DataPilot<br>
 |--alembic<br>
 |--data<br>
@@ -127,7 +126,7 @@ DataPilot<br>
 |--README.md<br>
 |--requirements.txt<br>
 |--run.py<br>
-`
+
 
 ## Running Tests
 

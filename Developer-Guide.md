@@ -1,32 +1,43 @@
 # Developer Guide
 
 ## Prerequisites
-Before starting development, the following tools should be available on the developer machine:<br>
-- Python 3.10 or newer is recommended.<br> 
-- pip for installing Python dependencies.<br>
-- Configure .env file for setting up the connection to openrouter: an example .env file already exists in the repository, you just need to generate a key in the openrouter site and copy it in the file.<br>
-- Git for cloning and working with the repository.<br>
-- A code editor or IDE such as PyCharm or Visual Studio Code.<br>
+Before starting development, ensure the following tools and software are installed:
+
+- Python 3.10 or newer
+- pip for installing Python dependencies
+- Git for cloning and managing the repository
+- A code editor or IDE such as PyCharm or Visual Studio Code
+- A configured `.env` file for the AI functionality. An example (`.env.example`) is included in the repository. Create an API key on OpenRouter and copy it into the `.env` file.
 
 
 ## Setup & Build
-The applicatino can be started directly after installing the dependencies.
+The following steps describe how to set up a local development environment and start the application.
 1. Clone the repository: `git clone https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot.git`
 2. Open the project folder in the IDE.
 3. Create a virtual environment: `python -m venv .venv`
-4. Activate the virtual environment: `source .venv/bin/activate`
+4. Activate the virtual environment
+Linux/macOS:
+```bash
+source .venv/bin/activate
+```
+Windows:
+```bash
+.venv\Scripts\activate
+```
 5. Install dependencies: `pip install -r requirements.txt`
 6. Setting up the .env file
-    1. Create a new .env file from the ".venv.example"
-    2. Go to openrouter site, create an account and generate a key.
+    1. Create a new .env file from the ".env.example"
+    2. Create an account on OpenRouter and generate an API key.
     3. Copy the key into the newly created .env file
 7. Start the application: `python run.py`
 8. Optional: If you want to generate an executable: `pyinstaller DataPilot.spec`
 
-When run.py is executed, the application initializes the database, creates the QApplication, applies the application icon, opens the app main window.
+Executing run.py initializes the local database (if necessary), creates the QApplication, loads the application theme and icon, and opens the start window.
+
 
 ## Project Structure
-`
+The project is organized into feature-oriented modules. Each major feature (AI, Charts, Dashboard, Projects) contains its own models, services, and user interface components.<br>
+```
 DataPilot
 |--alembic
 |--data
@@ -118,12 +129,36 @@ DataPilot
 |--README.md
 |--requirements.txt
 |--run.py
-`
+```
 
 ## Running Tests
+The test suite uses `pytest` and can be run from the project root:
+
+```bash
+cd DataPilot      # the project root, same level as run.py
+pytest
+```
+
+### Test coverage
+Automated tests currently focus on the persistence layer and the AI service layer.<br>
+There is no automated frontend/GUI test suite. UI functionality was validated manually and through the playtest (see [Playtest Evaluation](PlayTest)).
+
+| Test file | Purpose |
+| ---- | ----- |
+| **`tests/database/test_crud.py`** | Tests project persistence via `ProjectService`: creating, retrieving, renaming, and deleting projects, and adding/removing CSV file paths from a project (single and multiple). Uses a dedicated test database created and torn down automatically for each test. |
+| **`tests/ai/test_dataset_profiler.py`** | Tests `profile_dataframe`, which analyzes a DataFrame and detects its basic properties: row/column counts, duplicate rows, numeric and datetime columns, columns with missing values, columns with outliers, and identifier-like columns (e.g. an ID column shouldn't be mistaken for a regular numeric measure). Also tests handling of empty and invalid input. |
+| **`tests/ai/test_recommendation_service.py`** | Tests the recommendation logic that turns a dataset profile into suggestions: detecting common data issues (duplicates, missing values, constant columns, outliers) and recommending appropriate chart types (histogram, scatter, bar, line) based on column types. |
+| **`tests/ai/test_ai_service.py`** | Tests the higher-level AI service functions that combine profiling and recommendations into a single analysis result, and expose cleaning/chart suggestions independently. |
 
 
 ## Deployment / Build Executable
-PyInstaller is used to package the desktop application into a standalone distributable executable. <br>
+PyInstaller is used to package DataPilot as a standalone desktop application.<br>
 To generate the executable execute this command: `pyinstaller DataPilot.spec`<br>
-this will create an artifact suitable for you machine OS (windows/MacOS)
+This generates an executable for the operating system on which the command is executed.
+
+
+## Known Limitations & Technical Debt
+| Issue | Impact | Status |
+|---|---|---|
+| No automated frontend/GUI test coverage | UI regressions rely on manual testing | Known limitation |
+| No automated tests for Chart, Dashboard, or Cleaning features | Backend logic in these areas is unverified by tests | Known limitation |

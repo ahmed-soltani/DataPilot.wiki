@@ -24,7 +24,7 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
     - Project Structure
     - Running Tests
     - Deployment / Build Executable
-    - Known Issues & Technical Debt
+    - Known Limitations & Technical Debt
 5. [User Guide](User-Guide)
     - System Requirements
     - Installation

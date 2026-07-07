@@ -13,7 +13,7 @@ The following steps describe how to set up a local development environment and s
 1. Clone the repository: `git clone https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot.git`
 2. Open the project folder in the IDE.
 3. Create a virtual environment: `python -m venv .venv`
-4. Activate the virtual environment
+4. Activate the virtual environment<br>
 Linux/macOS:
 ```bash
 source .venv/bin/activate

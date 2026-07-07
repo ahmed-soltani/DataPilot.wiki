@@ -6,12 +6,12 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
 
 ## Index
 1. [Project Overview](Project-Overview)
-    - Description & Use Case
-    - Team & Responsibilities
-    - Links & Access
-    - Sources & AI-Disclaimer
-    - Glossary
-    - Licenses
+    - [Description & Use Case](Project-Overview#description)
+    - [Team & Responsibilities](Project-Overview#team--responsibilities)
+    - [Links & Access](Project-Overview#links--access)
+    - [Sources & AI-Disclaimer](Project-Overview#sources--ai-disclaimer)
+    - [Glossary](Project-Overview#glossary)
+    - [Licenses](Project-Overview#licenses)
 2. [Requirements and Use Cases](Requirements-and-Use-Cases)
 3. [Architecture and Data Model](Architecture-and-Data-Model)
     - System Architecture

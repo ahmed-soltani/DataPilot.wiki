@@ -1,5 +1,3 @@
-# Developer Guide
-
 ## Prerequisites
 Before starting development, ensure the following tools and software are installed:
 

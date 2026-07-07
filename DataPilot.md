@@ -1,5 +1,3 @@
-# DataPilot
-
 ## Introduction:
 DataPilot is a desktop application that helps non-technical users turn raw CSV data into clear insights, without needing to write code for data analysis or modeling. It provides a no-code interface for cleaning, visualizing, and analyzing CSV files with AI assistance, so users can go from a spreadsheet to a chart in minutes.
 
@@ -39,5 +37,5 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
     - Sprint 4
     - Sprint 5
     - Sprint 6
-7. [Playtest Evaluation](PlayTest)
+7. [Playtest Evaluation](Playtest-Evaluation)
 8. [Lessons Learned](Lessons-Learned) 

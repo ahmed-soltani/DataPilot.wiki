@@ -1,5 +1,3 @@
-# Architecture and Data Model
-
 ## System Architecture
 DataPilot follows a layered desktop architecture built with PySide6 that separates the user interface, application logic, and data persistence into distinct layers.<br> 
 The graphical user interface consists of windows and dialogs that handle user interactions but never communicate directly with the database or file system. Instead, UI components delegate operations to controllers and service classes, which encapsulate the application's business logic.<br>

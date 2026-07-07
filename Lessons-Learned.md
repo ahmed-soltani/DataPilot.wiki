@@ -1,5 +1,3 @@
-# Lessons Learned
-
 During the development of DataPilot, the team learned several important lessons about technical planning, collaboration, and user-centered application design.
 
 ## Technical Lessons

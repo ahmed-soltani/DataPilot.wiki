@@ -1,5 +1,3 @@
-# Requirements and Use Cases
-
 ## Functional Requirements
 FR#001: The application must allow user to switch the language settings.<br>
 FR#002: The application must allow user to switch between light and dark themes.<br>

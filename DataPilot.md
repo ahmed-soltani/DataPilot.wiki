@@ -1,7 +1,7 @@
 # DataPilot
 
 ## Introduction:
-DataPilot is a desktop application that helps non-technical users turn raw CSV data into clear insights, without needing to write code for data analysis or modeling. It provides a no-code interface for cleaning, visualizing, and — with AI assistance — analyzing CSV files, so users can go from a spreadsheet to a chart in minutes.
+DataPilot is a desktop application that helps non-technical users turn raw CSV data into clear insights, without needing to write code for data analysis or modeling. It provides a no-code interface for cleaning, visualizing, and analyzing CSV files with AI assistance, so users can go from a spreadsheet to a chart in minutes.
 
 
 ## Index
@@ -19,12 +19,12 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
     - [Design Decisions](Architecture-and-Data-Model#design-decisions)
     - [Tech Stack](Architecture-and-Data-Model#tech-stack)
 4. [Developer Guide](Developer-Guide)
-    - Prerequisites
-    - Setup & Build
-    - Project Structure
-    - Running Tests
-    - Deployment / Build Executable
-    - Known Limitations & Technical Debt
+    - [Prerequisites](Developer-Guide#prerequisites)
+    - [Setup & Build](Developer-Guide#setup--build)
+    - [Project Structure](Developer-Guide#project-structure)
+    - [Running Tests](Developer-Guide#running-tests)
+    - [Deployment](Developer-Guide#deployment)
+    - [Known Limitations & Technical Debt](Developer-Guide#known-limitations--technical-debt)
 5. [User Guide](User-Guide)
     - System Requirements
     - Installation

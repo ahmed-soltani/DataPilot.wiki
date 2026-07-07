@@ -151,7 +151,7 @@ There is no automated frontend/GUI test suite. UI functionality was validated ma
 | **`tests/ai/test_ai_service.py`** | Tests the higher-level AI service functions that combine profiling and recommendations into a single analysis result, and expose cleaning/chart suggestions independently. |
 
 
-## Deployment / Build Executable
+## Deployment
 PyInstaller is used to package DataPilot as a standalone desktop application.<br>
 To generate the executable execute this command: `pyinstaller DataPilot.spec`<br>
 This generates an executable for the operating system on which the command is executed.

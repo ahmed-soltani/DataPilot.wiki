@@ -68,5 +68,6 @@ AI-based tools were used to support brainstorming, documentation drafting, wordi
 | alembic | MIT |
 | requests | Apache 2.0 |
 | python-dotenv | BSD |
+| scikit-learn | BSD |
 | folder icon | [link](https://www.iconpacks.net/free-icon/folder-1484.html) |
 | csv icon | [link](https://www.iconpacks.net/free-icon/csv-1518.html) |

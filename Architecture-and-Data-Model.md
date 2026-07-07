@@ -16,12 +16,57 @@ The Entity-Relationship diagram illustrates the database schema and the relation
 
 ![ER Diagram](uploads/diagrams/ER_diagram.png)
 
-While the Entity-Relationship diagram focuses on persistent data, the class diagram provides a broader view of the application's object structure. Besides the database entities, it also illustrates important classes, their attributes, and their relationships within the application's architecture.
-
-![Class Diagram](uploads/diagrams/class_diagram.png)
-
 ## Design Decisions
+
+### Desktop application
+A desktop application was chosen because the project focuses on local CSV analysis and does not require server-side infrastructure or multi-user access.
+
+### Python as the core language
+Python was chosen because most team members already had experience with it, and it provides mature libraries covering every layer we needed: GUI (PySide6), data processing (pandas), and machine learning (scikit-learn) — avoiding the need to mix languages across the stack.
+
+### PySide6 over Tkinter for the GUI
+The choice was between Tkinter and PySide6. PySide6 was chosen for its wider range of built-in components, native desktop look and feel, and support for more advanced widgets and dialogs than Tkinter offers out of the box.
+
+### Plotly alongside Matplotlib for charts
+Matplotlib was used first, for plotting charts and generating static chart images. As development progressed, the team wanted higher-quality, interactive charts, which led to introducing Plotly for interactive HTML-based chart previews. Matplotlib-generated static images were kept for thumbnails in the chart list and dashboard, so both libraries are used for different purposes rather than one replacing the other.
+
+### SQLModel and Alembic for persistence
+Handwritten SQL was avoided in favor of SQLModel as the ORM, paired with Alembic for schema migrations. This was chosen specifically to support schema evolution across a 6-person team working in parallel, where handwritten SQL migrations would be error-prone and hard to coordinate.
+
+### CSV files stored on disk, not in the database
+Large CSV files are stored in a local folder structure rather than inside SQLite. Only project and file metadata is persisted in the database. This avoids bloating the database with large binary/text blobs and keeps file access fast and simple.
+
+### Cloud-hosted AI instead of a local model
+A locally hosted LLM (e.g. via Ollama) was considered, but rejected due to hardware requirements (20–40 GB RAM). A cloud-hosted model accessed via OpenRouter was chosen instead, keeping the app lightweight and avoiding a large local dependency. To address privacy concerns, only a compact, locally computed dataset profile is sent to the AI service — not the raw CSV data.
+
+### Light and dark theme support
+Theme support was added after the team recognized that development had focused heavily on functionality, with less attention paid to visual polish. Adding light/dark modes was a deliberate step toward improving the app's overall presentation.
+
+### English and German language support
+Multi-language support was added after playtest feedback specifically raised the app being English-only as a limitation for non-native speakers.
 
 
 ## Tech Stack
 
+**Language:** Python
+
+**GUI / Frontend**
+PySide6
+
+**Data Processing & Analysis**
+pandas, numpy, scikit-learn
+
+**Visualization**
+matplotlib, plotly
+
+**Persistence**
+SQLite, SQLModel, alembic
+
+**Testing**
+pytest
+
+**Packaging / Deployment**
+pyinstaller, GitLab CI/CD
+
+**External Services**
+OpenRouter (LLM API access)

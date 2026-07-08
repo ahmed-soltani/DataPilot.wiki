@@ -32,11 +32,11 @@ Responsibilities were not strictly separated. Major architectural and organizati
 | Leon Boyi<br>Yusuf Acikalin | 921827<br>922060 | - Overall project architecture and boilerplate setup<br>- Style definition and UI design<br>- Internationalization and language switching<br>- Theme management (light/dark mode)<br>- CI/CD pipeline<br>- Project management feature<br>- Data and CSV cleaning feature<br>- Bug fixes<br>- Presentation and live demo |
 
 ## Links & Access
-| Resource | Link | Notes |
-| -------- | ---- | ----- |
-| Pitch | [DataPilot Pitch](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot/-/wikis/uploads/fe130aa1cf177880f8485e7f8215f821/Data_Pilot_Pitch.pdf) | N/A |
-| Gitlab repository | [repo](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot) | Access to the repository is restricted and cannot be shared publicly |
-| Final presentation | [Final Presentation]() | N/A |
+| Resource | Link |
+| -------- | ---- |
+| Pitch | [DataPilot Pitch](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot/-/wikis/uploads/fe130aa1cf177880f8485e7f8215f821/Data_Pilot_Pitch.pdf) |
+| Gitlab repository | [repo](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot) |
+| Final presentation | [Final Presentation]() |
 
 
 ## Sources & AI-Disclaimer

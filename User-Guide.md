@@ -29,10 +29,36 @@ Once you created and selected your first project, you'll be incoutered with this
 ![Home View](uploads/Screenshots/Home2.jpg)
 
 1. **Project list** : shows all existing projects. Click a project to select it before opening, renaming, or deleting it.
-2. **?** : button opens the in-app help overlay for this view.
+2. **?** : opens the in-app help overlay for this view.
 3. **Sort projects** : sorts the project list by name (A–Z / Z–A) or by creation date (newest / oldest first).
 4. **New Project** : creates a new project and opens its workspace.
 5. **Open** : opens the currently selected project.
 6. **Rename** : renames the currently selected project.
 7. **Delete** : permanently deletes the currently selected project, including all of its CSV files and charts.
 
+### Project View
+When you open a project for the first time, before any CSV has been added, you'll see an empty state with a drag-and-drop area:
+
+![Project View](uploads/Screenshots/Project1.jpg)
+
+1. **Back** : returns to the Home view (project list).
+2. **Attach CSV** : opens a file picker to import a CSV. You can also drag and drop a file directly onto this view.
+
+Once a CSV has been added, the project view shows it as a resource, along with the project's main actions:
+
+![Project View](uploads/Screenshots/Project2.jpg)
+
+1. **Back** : returns to the Home view (project list).
+2. **Attach CSV** : opens a file picker to import a CSV.
+3. **CSV list** — shows all CSV files attached to this project. Select a file before cleaning, charting, or removing it.
+4. **Clean** — opens the cleaning view for the selected CSV.
+5. **Charts** — opens the chart view for the selected CSV.
+6. **Dashboard** — opens the dashboard for this project.
+7. **Remove** — deletes the selected CSV from the project.
+
+Double-clicking a CSV opens a page with a first basic analysis of the dataset:
+
+![CSV View](uploads/Screenshots/Project3.jpg)
+
+1. **AI button** — opens the AI Dataset Assistant for this CSV (see the AI Dataset Assistant section below).
+2. **Select Column** — choose a numeric column to view its statistics (mean, max, min).

@@ -113,11 +113,11 @@ Once charts exist, they're listed here, and can be added to, modified, or delete
 #### Creating a chart
 The creation dialog lets you configure a new chart in three sections: **Dataset** (the CSV file the chart is based on), **General settings** (chart type, name, title, and color), and **Axis settings** (X/Y axis columns and orientation).
 
-![Create chart dialog — top](uploads/Screenshots/Chart_creation_dialog1.jpg){width=400 align=center}
+![Create chart dialog — top](uploads/Screenshots/Chart_creation_dialog1.jpg){width=400}
 
 Scrolling down reveals **Data Options**, letting you set a sort order and limit the number of categories shown (up to 1,000), which is useful for datasets with many unique values.
 
-![Create chart dialog — Data Options](uploads/Screenshots/Chart_creation_dialog2.jpg)
+![Create chart dialog — Data Options](uploads/Screenshots/Chart_creation_dialog2.jpg){width=400}
 
 1. **Cancel** : closes the dialog without creating the chart.
 2. **Add** : creates the chart with the configured settings.
@@ -125,7 +125,7 @@ Scrolling down reveals **Data Options**, letting you set a sort order and limit 
 #### Modifying a chart
 The modification dialog uses the same layout as chart creation, pre-filled with the selected chart's current settings.
 
-![Modify chart dialog](uploads/Screenshots/Chart_modification_dialog1.jpg)
+![Modify chart dialog](uploads/Screenshots/Chart_modification_dialog1.jpg){width=400}
 
 1. **Cancel** : discards changes.
 2. **Save changes** : applies the updated settings to the chart.

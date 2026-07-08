@@ -17,6 +17,10 @@ When you launch DataPilot, you'll see the app's starting screen.
 
 ![Home View](uploads/Screenshots/Home1.jpg)
 
+1. **Create your first project** : since no projects exist yet, this button starts the project creation flow. This is the entry point for all further work in DataPilot.
+2. **Theme toggle** : switches the application between light and dark mode.
+3. **Language toggle** : switches the application language between English and German.
+
 
 ## Features & Workflows
 

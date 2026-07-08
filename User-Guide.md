@@ -23,5 +23,16 @@ When you launch DataPilot, you'll see the app's starting screen.
 
 
 ## Features & Workflows
+### Home View
+Once you created and selected your first project, you'll be incoutered with this page:
 
+![Home View](uploads/Screenshots/Home2.jpg)
+
+1. **Project list** : shows all existing projects. Click a project to select it before opening, renaming, or deleting it.
+2. **?** : button opens the in-app help overlay for this view.
+3. **Sort projects** : sorts the project list by name (A–Z / Z–A) or by creation date (newest / oldest first).
+4. **New Project** : creates a new project and opens its workspace.
+5. **Open** : opens the currently selected project.
+6. **Rename** : renames the currently selected project.
+7. **Delete** : permanently deletes the currently selected project, including all of its CSV files and charts.
 

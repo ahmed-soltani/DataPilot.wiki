@@ -35,7 +35,7 @@ Responsibilities were not strictly separated. Major architectural and organizati
 | Resource | Link | Notes |
 | -------- | ---- | ----- |
 | Pitch | [DataPilot Pitch](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot/-/wikis/uploads/fe130aa1cf177880f8485e7f8215f821/Data_Pilot_Pitch.pdf) | N/A |
-| Gitlab repository | N/A | Access to the repository is restricted and cannot be shared publicly |
+| Gitlab repository | [repo](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot) | Access to the repository is restricted and cannot be shared publicly |
 | Final presentation | [Final Presentation]() | N/A |
 
 

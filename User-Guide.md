@@ -165,7 +165,7 @@ The modification dialog uses the same layout as chart creation, pre-filled with 
 2. **Save changes** : applies the updated settings to the chart.
 
 #### Viewing a chart
-Selecting a saved chart opens an interactive preview.
+Double-clicking a saved chart opens an interactive preview.
 
 ![Interactive chart preview](uploads/Screenshots/Chart3.jpg)
 

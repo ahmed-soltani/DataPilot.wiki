@@ -30,12 +30,12 @@ DataPilot is a desktop application that helps non-technical users turn raw CSV d
     - Features & Workflows (annotated screenshots)
     - FAQ 
 6. [Process](Process)
-    - Meeting protocol
-    - Sprint 1
-    - Sprint 2
-    - Sprint 3
-    - Sprint 4
-    - Sprint 5
-    - Sprint 6
+    - [Meeting protocol](Process#meeting-protocol)
+    - [Sprint 1](Process#sprint-1)
+    - [Sprint 2](Process#sprint-2)
+    - [Sprint 3](Process#sprint-3)
+    - [Sprint 4](Process#sprint-4)
+    - [Sprint 5](Process#sprint-5)
+    - [Sprint 6](Process#sprint-6)
 7. [Playtest Evaluation](Playtest-Evaluation)
 8. [Lessons Learned](Lessons-Learned) 

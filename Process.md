@@ -36,7 +36,7 @@ Sprint planning was carried out collaboratively: the team collectively decided w
 
 - **UI and usability improvements:** The application's navigation was redesigned to reduce unnecessary pop-up windows. Help overlays were introduced for each view, reusable dialog components were created, and error handling was standardized throughout the application.
 
--**Dashboard prototype:** Development of the dashboard feature began, providing the foundation for combining multiple charts into a single overview page.
+- **Dashboard prototype:** Development of the dashboard feature began, providing the foundation for combining multiple charts into a single overview page.
 
 - **Bug fixing and refactoring:** Several issues from previous sprints were resolved, including foreign-key relationships, dialog behavior, duplicated validation logic, and integration of the visualization feature into the main application window.
 

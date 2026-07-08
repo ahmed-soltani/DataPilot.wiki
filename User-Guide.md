@@ -139,3 +139,12 @@ Selecting a saved chart opens an interactive preview.
 
 
 ### Dashboard
+The dashboard lets you arrange and interact with charts from the current project.
+
+![Dashboard](uploads/Screenshots/Dashboard.jpg)
+
+1. **Create chart** : opens the chart creation dialog directly from the dashboard.
+2. **Export PDF** : exports the current dashboard layout as a PDF.
+3. **Add existing chart** : a dropdown listing charts not yet on the dashboard; selecting one adds it to the canvas.
+4. **Canvas** : the dashboard's 2D layout area, where charts can be freely positioned.
+5. **Chart card** : an added chart on the canvas. Charts can be resized, repositioned by dragging, and removed using the **×** button in the top-right corner of the card.

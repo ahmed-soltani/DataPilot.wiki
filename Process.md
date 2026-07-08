@@ -67,7 +67,7 @@ Sprint planning was carried out collaboratively: the team collectively decided w
 - **Polish and bug fixes:** The final development sprint focused on improving consistency across the application by refining the user interface, resolving usability issues, and fixing remaining bugs identified during testing.
 
 
-## Sprint 6 (6th meet with prof)
+## Sprint 6
 - **Final AI functionality:** The AI feature was completed by introducing an interactive chatbot that allows users to ask natural-language questions about their uploaded datasets. The chatbot combines locally generated dataset analysis with responses from a large language model to provide contextual insights.
 
 - **Dashboard export:** A PDF export function was added, enabling users to generate reports from the dashboard containing the selected visualizations.

@@ -92,6 +92,40 @@ Switching to the **Ask DataPilot** tab lets you ask free-text questions about th
 
 
 ### Data Cleaning View
+Opened via the **Clean** button from the Project view. Cleaning operations are organized into an expandable checklist, each item targeting a specific type of data issue.
+
+![Cleaning Checklist](uploads/Screenshots/Clean1.jpg)
+
+1. **Clean Checklist** : expandable sections for each cleaning operation: dropping specific columns, dropping missing values, removing outliers, dropping duplicates, fixing inconsistent values, fixing invalid values, and fixing data types.
+2. **Edit** : opens the Data Editor for manual, cell-by-cell editing (see below).
+3. **More data (max. 1000)** : expands the preview from 10 rows to up to 1,000 rows.
+
+Expanding a checklist item reveals its specific options. For example, **Drop specific columns**, **Drop missing values**, and **Drop outliers** each list the dataset's columns (or numeric columns only, for outliers) as selectable buttons.
+
+![Cleaning Checklist — expanded](uploads/Screenshots/Clean2.jpg)
+
+Once your selections are made across the checklist, scrolling down reveals the dataset preview and the action to apply the chosen operations.
+
+![Cleaning Checklist — preview and apply](uploads/Screenshots/Clean3.jpg)
+
+4. **Clean Data** : applies all selected cleaning operations and generates a new file with the changes, leaving the original CSV unchanged.
+
+### Data Editor
+Opened via the **Edit** button from the Cleaning Checklist. Allows direct, manual editing of individual cells. Editing a CSV this way creates a new file with an `_edit` suffix, keeping it distinct from both the original file and any `_clean` output, so that the original data is never overwritten.
+
+![Data Editor](uploads/Screenshots/Clean_Edit.jpg)
+
+1. **Undo** : reverts the last change made in the Data Editor.
+2. **Redo** : re-applies a change that was just undone.
+3. **Rename CSV** : renames the current CSV file.
+4. **Add Row** : appends a new empty row to the dataset.
+
+Right-clicking a cell in a numeric column with missing values opens a fill-value menu, offering several methods to fill the missing value.
+
+![Data Editor — fill value menu](uploads/Screenshots/Clean_Edit2.jpg)
+
+5. **Fill value options** : Median, Interpolation, KNN, Linear Regression, or Random Forest.
+6. **Save Changes** : persists all edits made in the Data Editor.
 
 
 ### Chart View
@@ -143,7 +177,7 @@ The dashboard lets you arrange and interact with charts from the current project
 
 ![Dashboard](uploads/Screenshots/Dashboard.jpg)
 
-1. **Create chart** : opens the chart creation dialog directly from the dashboard.
+1. **Create chart** : opens the chart View directly from the dashboard.
 2. **Export PDF** : exports the current dashboard layout as a PDF.
 3. **Add existing chart** : a dropdown listing charts not yet on the dashboard; selecting one adds it to the canvas.
 4. **Canvas** : the dashboard's 2D layout area, where charts can be freely positioned.

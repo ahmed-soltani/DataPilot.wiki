@@ -36,6 +36,7 @@ Once you created and selected your first project, you'll be incoutered with this
 6. **Rename** : renames the currently selected project.
 7. **Delete** : permanently deletes the currently selected project, including all of its CSV files and charts.
 
+
 ### Project View
 When you open a project for the first time, before any CSV has been added, you'll see an empty state with a drag-and-drop area:
 
@@ -50,15 +51,51 @@ Once a CSV has been added, the project view shows it as a resource, along with t
 
 1. **Back** : returns to the Home view (project list).
 2. **Attach CSV** : opens a file picker to import a CSV.
-3. **CSV list** — shows all CSV files attached to this project. Select a file before cleaning, charting, or removing it.
-4. **Clean** — opens the cleaning view for the selected CSV.
-5. **Charts** — opens the chart view for the selected CSV.
-6. **Dashboard** — opens the dashboard for this project.
-7. **Remove** — deletes the selected CSV from the project.
+3. **CSV list** : shows all CSV files attached to this project. Select a file before cleaning, charting, or removing it.
+4. **Clean** : opens the cleaning view for the selected CSV.
+5. **Charts** : opens the chart view for the selected CSV.
+6. **Dashboard** : opens the dashboard for this project.
+7. **Remove** : deletes the selected CSV from the project.
 
 Double-clicking a CSV opens a page with a first basic analysis of the dataset:
 
 ![CSV View](uploads/Screenshots/Project3.jpg)
 
-1. **AI button** — opens the AI Dataset Assistant for this CSV (see the AI Dataset Assistant section below).
-2. **Select Column** — choose a numeric column to view its statistics (mean, max, min).
+1. **AI button** : opens the AI Dataset Assistant for this CSV (see the AI Dataset Assistant section below).
+2. **Select Column** : choose a numeric column to view its statistics (mean, max, min).
+
+
+### AI Dataset Assistant
+Opens when you click the AI button:
+
+![AI Dataset Assistant — Overview](uploads/Screenshots/Ai1.jpg)
+
+1. **Overview** : shows dataset statistics, an AI-generated explanation of the dataset, and a set of locally calculated "Verified Local Facts" that don't depend on the AI service. 
+2. **Ask DataPilot tabs** : opens the Chatbot interface.
+
+Below that, **Priority Actions** lists specific issues detected in the dataset, such as identifier-like columns, missing values, or outliers, each tagged by severity (Info, Warning, or Critical).
+
+![AI Dataset Assistant — Priority Actions](uploads/Screenshots/Ai2.jpg)
+
+Further down, **Recommended Charts** suggests visualizations based on the dataset's column types.<br>
+At the buttom there is a short privacy note clarifying that only a compact summary of the dataset ,not the full CSV, is sent to the AI provider.
+
+![AI Dataset Assistant — Recommended Charts](uploads/Screenshots/Ai3.jpg)
+
+Switching to the **Ask DataPilot** tab lets you ask free-text questions about the dataset.
+
+![Ask DataPilot](uploads/Screenshots/Ai4.jpg)
+
+1. **Clear chat** — resets the conversation.
+2. **Starting questions** — pre-written prompts you can click to get started.
+3. **Message input & Send** — type and submit your own question.
+
+
+### Data Cleaning View
+
+
+### Chart View
+
+
+
+### Dashboard

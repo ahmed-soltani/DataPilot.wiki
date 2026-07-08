@@ -16,7 +16,7 @@ The following steps describe how to set up a local development environment and s
 4. Activate the virtual environment<br>
 Linux/macOS:
 ```bash
-source .venv/bin/activate
+source .venv/Scripts/activate
 ```
 Windows:
 ```bash

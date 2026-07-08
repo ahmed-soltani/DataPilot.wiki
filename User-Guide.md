@@ -1,11 +1,23 @@
 ## System Requirements
+DataPilot is a desktop application built with Python and PySide6, and has been tested on both Windows and macOS. No specific hardware requirements have been identified.<br> 
+The application does not perform intensive local computation, and most processing (data cleaning, chart rendering) is lightweight for typical CSV file sizes.
 
+An internet connection is required to use the AI Dataset Assistant, since dataset summaries, chart recommendations, and the Ask DataPilot chat feature rely on a cloud-hosted AI service accessed via OpenRouter.<br>
+All other features project management, CSV import, data cleaning, chart creation, and the dashboard work fully offline.
 
 ## Installation
+DataPilot is not currently distributed as a pre-built executable.<br> 
+To run the application, you will need to build it yourself from the source code using PyInstaller, following the steps in the [Developer Guide](Developer-Guide) under **Deployment / Build Executable**.
+
+Once built, the generated executable can be run directly. No additional installation steps or dependencies are required to launch the application.
 
 
 ## First Steps
+When you launch DataPilot, you'll see the app's starting screen.
+
+![Home View](uploads/Screenshots/Home1.jpg)
 
 
 ## Features & Workflows
+
 

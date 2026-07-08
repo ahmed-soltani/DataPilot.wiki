@@ -113,7 +113,7 @@ Once charts exist, they're listed here, and can be added to, modified, or delete
 #### Creating a chart
 The creation dialog lets you configure a new chart in three sections: **Dataset** (the CSV file the chart is based on), **General settings** (chart type, name, title, and color), and **Axis settings** (X/Y axis columns and orientation).
 
-![Create chart dialog — top](uploads/Screenshots/Chart_creation_dialog1.jpg)
+![Create chart dialog — top](uploads/Screenshots/Chart_creation_dialog1.jpg){width=400}
 
 Scrolling down reveals **Data Options**, letting you set a sort order and limit the number of categories shown (up to 1,000), which is useful for datasets with many unique values.
 

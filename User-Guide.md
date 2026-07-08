@@ -95,7 +95,47 @@ Switching to the **Ask DataPilot** tab lets you ask free-text questions about th
 
 
 ### Chart View
+When no charts exist yet for a CSV, you'll see an empty state.
 
+![Charts — empty](uploads/Screenshots/Chart1.jpg)
+
+1. **Create your first chart** : opens the chart creation dialog.
+
+Once charts exist, they're listed here, and can be added to, modified, or deleted.
+
+![Charts — saved](uploads/Screenshots/Chart2.jpg)
+
+2. **Saved charts list** : select a chart before modifying or deleting it.
+3. **Add** : opens the chart creation dialog.
+4. **Modify** : opens the modification dialog for the selected chart.
+5. **Delete** : removes the selected chart.
+
+#### Creating a chart
+The creation dialog lets you configure a new chart in three sections: **Dataset** (the CSV file the chart is based on), **General settings** (chart type, name, title, and color), and **Axis settings** (X/Y axis columns and orientation).
+
+![Create chart dialog — top](uploads/Screenshots/Chart_creation_dialog1.jpg)
+
+Scrolling down reveals **Data Options**, letting you set a sort order and limit the number of categories shown (up to 1,000), which is useful for datasets with many unique values.
+
+![Create chart dialog — Data Options](uploads/Screenshots/Chart_creation_dialog2.jpg)
+
+1. **Cancel** : closes the dialog without creating the chart.
+2. **Add** : creates the chart with the configured settings.
+
+#### Modifying a chart
+The modification dialog uses the same layout as chart creation, pre-filled with the selected chart's current settings.
+
+![Modify chart dialog](uploads/Screenshots/Chart_modification_dialog1.jpg)
+
+1. **Cancel** : discards changes.
+2. **Save changes** : applies the updated settings to the chart.
+
+#### Viewing a chart
+Selecting a saved chart opens an interactive preview.
+
+![Interactive chart preview](uploads/Screenshots/Chart3.jpg)
+
+1. **Plotly toolbar** : standard Plotly controls: download as PNG, zoom, pan, select, and reset the view.
 
 
 ### Dashboard

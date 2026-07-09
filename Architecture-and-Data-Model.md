@@ -35,7 +35,8 @@ Handwritten SQL was avoided in favor of SQLModel as the ORM, paired with Alembic
 Large CSV files are stored in a local folder structure rather than inside SQLite. Only project and file metadata is persisted in the database. This avoids bloating the database with large binary/text blobs and keeps file access fast and simple.
 
 ### Cloud-hosted AI instead of a local model
-A locally hosted LLM (e.g. via Ollama) was considered, but rejected due to hardware requirements (20–40 GB RAM). A cloud-hosted model accessed via OpenRouter was chosen instead, keeping the app lightweight and avoiding a large local dependency. To address privacy concerns, only a compact, locally computed dataset profile is sent to the AI service — not the raw CSV data.
+A locally hosted LLM (e.g. via Ollama) was considered, but rejected due to hardware requirements (20–40 GB RAM). A cloud-hosted model accessed via OpenRouter was chosen instead, keeping the app lightweight and avoiding a large local dependency.<br> 
+To address privacy concerns, only a compact, locally computed dataset profile is sent to the AI service, not the raw CSV data.
 
 ### Light and dark theme support
 Theme support was added after the team recognized that development had focused heavily on functionality, with less attention paid to visual polish. Adding light/dark modes was a deliberate step toward improving the app's overall presentation.

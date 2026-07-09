@@ -2,7 +2,8 @@
 The team met every *Tuesday* at the university to discuss the progress of each subgroup, review the work completed during the previous week, and plan the tasks for the current sprint. The primary communication channel throughout the project was a *WhatsApp* group, while a dedicated *Discord* server was used for asynchronous communication. Team members posted short daily stand-up updates on Discord whenever they had worked on the project.
 
 Following the weekly meeting with the supervising professor, the team held a short internal meeting to discuss the feedback received and adjust the sprint plan if necessary.<br>
-Sprint planning was carried out collaboratively: the team collectively decided which features would be implemented during each sprint and created the corresponding *GitLab tickets*. While the feature scope was agreed upon as a group, each subgroup was responsible for defining the detailed acceptance criteria and the corresponding Definition of Done for its assigned tasks.
+Sprint planning was carried out collaboratively: the team collectively decided which features would be implemented during each sprint and created the corresponding *GitLab tickets*.<br>
+While the feature scope was agreed upon as a group, each subgroup was responsible for defining the detailed acceptance criteria and the corresponding Definition of Done for its assigned tasks.
 
 
 ## Sprint 1

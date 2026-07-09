@@ -86,9 +86,9 @@ Switching to the **Ask DataPilot** tab lets you ask free-text questions about th
 
 ![Ask DataPilot](uploads/Screenshots/Ai4.jpg)
 
-1. **Clear chat** — resets the conversation.
-2. **Starting questions** — pre-written prompts you can click to get started.
-3. **Message input & Send** — type and submit your own question.
+1. **Clear chat** : resets the conversation.
+2. **Starting questions** : pre-written prompts you can click to get started.
+3. **Message input & Send** : type and submit your own question.
 
 
 ### Data Cleaning View

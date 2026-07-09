@@ -159,9 +159,9 @@ The collected feedback helped identify strengths of the application as well as a
 
 ---
 
-## Appendix (Optional)
+## Appendix
 
-### A. [Questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSc4GI8xFZ2rl9iM-SHUii6E7EUNsT3byBsuMJButKdl2aTigw/viewform)
+### [Questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSc4GI8xFZ2rl9iM-SHUii6E7EUNsT3byBsuMJButKdl2aTigw/viewform)
 
-### B. [Test scenarios](uploads/fe130aa1cf177880f8485e7f8215f821/Testplan.pdf)
- [Test questions](uploads/fe130aa1cf177880f8485e7f8215f821/Testfrage.pdf)
+### [Test scenarios](uploads/fe130aa1cf177880f8485e7f8215f821/Testplan.pdf)
+### [Test questions](uploads/fe130aa1cf177880f8485e7f8215f821/Testfrage.pdf)

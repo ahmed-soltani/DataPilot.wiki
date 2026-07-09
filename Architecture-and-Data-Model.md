@@ -20,7 +20,7 @@ The Entity-Relationship diagram illustrates the database schema and the relation
 A desktop application was chosen because the project focuses on local CSV analysis and does not require server-side infrastructure or multi-user access.
 
 ### Python as the core language
-Python was chosen because most team members already had experience with it, and it provides mature libraries covering every layer we needed: GUI (PySide6), data processing (pandas), and machine learning (scikit-learn) — avoiding the need to mix languages across the stack.
+Python was chosen because most team members already had experience with it, and it provides mature libraries covering every layer we needed: GUI (PySide6), data processing (pandas), and machine learning (scikit-learn); avoiding the need to mix languages across the stack.
 
 ### PySide6 over Tkinter for the GUI
 The choice was between Tkinter and PySide6. PySide6 was chosen for its wider range of built-in components, native desktop look and feel, and support for more advanced widgets and dialogs than Tkinter offers out of the box.

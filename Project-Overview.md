@@ -1,5 +1,5 @@
 ## Description:
-DataPilot is a desktop application for working with CSV files. It provides a no-code interface for importing, cleaning, analyzing, and visualizing datasets — combining project management, data cleaning, and visualization in one local application. In addition, DataPilot offers AI-assisted support for chart recommendations, data analysis, and data cleaning suggestions.
+DataPilot is a desktop application for working with CSV files. It provides a no-code interface for importing, cleaning, analyzing, and visualizing datasets. It combines project management, data cleaning, and visualization in one local application. In addition, DataPilot offers AI-assisted support for chart recommendations, data analysis, and data cleaning suggestions.
 
 The primary goal of DataPilot is to make CSV-based data analysis accessible to users without requiring expertise in data science or programming. Instead of writing scripts using tools such as Jupyter Notebooks or pandas, users can work with their data through a guided graphical user interface.
 

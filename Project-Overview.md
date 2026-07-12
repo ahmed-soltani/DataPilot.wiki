@@ -36,7 +36,7 @@ Responsibilities were not strictly separated. Major architectural and organizati
 | -------- | ---- |
 | Pitch | [DataPilot Pitch](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot/-/wikis/uploads/fe130aa1cf177880f8485e7f8215f821/Data_Pilot_Pitch.pdf) |
 | Gitlab repository | [repo](https://gitlab.bht-berlin.de/project_bachelor/ss26/datapilot/datapilot) |
-| Final presentation | [Abschlusspraesentation_DataPilot.pdf](uploads/a6748aeee5df630a7fc876e30410b0a6/Abschlusspraesentation_DataPilot.pdf) |
+| Final presentation | [DataPilot Final presentation](uploads/9bd95535318a576a57782dcbbd31068d/Abschlusspraesentation_DataPilot.pdf) |
 
 
 ## Sources & AI-Disclaimer
@@ -68,4 +68,4 @@ AI-based tools were used to support brainstorming, documentation drafting, wordi
 | python-dotenv | BSD |
 | scikit-learn | BSD |
 | folder icon | [link](https://www.iconpacks.net/free-icon/folder-1484.html) |
-| csv icon | [link](https://www.iconpacks.net/free-icon/csv-1518.html) |
+| csv icon | [link](https://www.iconpacks.net/free-icon/csv-1518.html) |[Abschlusspraesentation_DataPilot.pdf](uploads/9bd95535318a576a57782dcbbd31068d/Abschlusspraesentation_DataPilot.pdf)
